@@ -1,0 +1,13 @@
+Version: '2.3'
+Cluster: dorca.dev
+description: Minimal Node.js demo
+Resources:
+  nodejs-hello:
+    type: nodejs:20
+    source: ./
+    startFile: index.js
+    httpPort: 3000
+    region: HEL
+    size: sm
+    healthCheck:
+      path: /health

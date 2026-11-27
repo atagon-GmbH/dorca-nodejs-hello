@@ -1,0 +1,9 @@
+{
+  "name": "dorca-demo-nodejs",
+  "version": "1.0.38",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
